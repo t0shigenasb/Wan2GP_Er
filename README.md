@@ -1,4 +1,4 @@
-# WanGP
+# WanGP Toshigen-Mod
 
 -----
 <p align="center">
